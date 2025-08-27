@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h3>Registration Form</h3>
+
+  <form id="registerForm">
+    <label>Street</label>
+    <input type="text" id="street" placeholder="Blk 1 Lot 2, Sample St." required><br><br>
+
+    <label>Municipality</label>
+    <input type="text" id="city" placeholder="Start typing city/municipality..." required>
+
+    <label>Barangay</label>
+    <input type="text" id="barangay" placeholder="Start typing barangay..." required>
+
+    <label>Birthdate</label>
+    <input type="date" id="birthdate" required>
+
+    <label>Age (auto)</label>
+    <input type="number" id="age" readonly><br><br>
+
+    <label>Full Name</label>
+    <input type="text" id="fullname" placeholder="Enter full name" required><br><br>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Enter email" required><br><br>
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Min 8, include Uppercase & Special" required>
+    <input type="checkbox" id="suggestPassword"> Suggest from name
+    <input type="checkbox" id="useSuggestedPassword"> Use suggested
+    <input type="checkbox" id="showPassword"> Show
+    <br><br>
+
+    <label>Confirm Password</label>
+    <input type="password" id="confirmPassword" placeholder="Repeat password" required><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <h3>Search & User Table</h3>
+  <input type="text" id="search" placeholder="Search name, email, age, street, city, barangay"><br><br>
+
+  <table border="1" id="userTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Street</th>
+        <th>City</th>
+        <th>Barangay</th>
+        <th>Birthdate</th>
+        <th>Age</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

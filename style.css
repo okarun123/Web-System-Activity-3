@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: white;
+  color: black;
+}
+
+h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: normal;
+}
+
+form {
+  margin-bottom: 20px;
+}
+
+label {
+  display: inline-block;
+  margin: 8px 0 4px;
+}
+
+input {
+  padding: 6px;
+  margin: 4px 8px 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+input[readonly] {
+  background: #f2f2f2;
+}
+
+button {
+  padding: 6px 14px;
+  border: 1px solid #000;
+  border-radius: 3px;
+  background: #eee;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+/* Search box */
+#search {
+  width: 50%;
+  padding: 6px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+/* Table styles like in your screenshot */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+table th, table td {
+  padding: 6px 10px;
+  border: 1px solid #999;
+  text-align: left;
+}
+
+table th {
+  background: #f2f2f2;
+  font-weight: bold;
+}
+
+td button {
+  padding: 4px 10px;
+  margin-right: 4px;
+  border: 1px solid #000;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+td button:first-child {
+  background: #eee;
+}
+
+td button:last-child {
+  background: #eee;
+}
